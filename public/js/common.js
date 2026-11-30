@@ -1,12 +1,3 @@
-var _hmt = _hmt || []
-
-function loadBaiduAnalytics() {
-  var hm = document.createElement('script')
-  hm.src = 'https://hm.baidu.com/hm.js?8952f7167d0a961aeccca9dba7df5781'
-  var s = document.getElementsByTagName('script')[0]
-  s.parentNode.insertBefore(hm, s)
-}
-
 function loadUmami() {
   const script = document.createElement('script')
   script.defer = true
@@ -38,7 +29,6 @@ function loadWwads() {
 }
 
 if (window.location.hostname.endsWith('zhcndoc.com')) {
-  loadBaiduAnalytics()
   loadUmami()
   loadGoogleAnalytics()
 }

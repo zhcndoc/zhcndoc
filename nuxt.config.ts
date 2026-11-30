@@ -1,5 +1,3 @@
-import { docsRedirects } from './config/docs-redirects'
-
 export default defineNuxtConfig({
   modules: [
     '@nuxt/content',
@@ -48,7 +46,6 @@ export default defineNuxtConfig({
     umamiToken: '',
   },
   routeRules: {
-    ...docsRedirects,
     '/api/insight/**': {
       cache: {
         maxAge: 60,
@@ -57,7 +54,7 @@ export default defineNuxtConfig({
     },
     '/api/project/**': {
       cache: {
-        maxAge: 10 * 60,
+        maxAge: 5,
         swr: true,
       },
     },
